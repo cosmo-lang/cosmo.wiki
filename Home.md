@@ -1,10 +1,10 @@
-## Welcome to the Cosmo Wiki!
+# Welcome to the Cosmo Wiki!
 This page will host everything you need to know about Cosmo.
 
-### About
+## About
 Cosmo is a simple statically-typed programming language written in pure Crystal. Cosmo is not officially released and most likely not be used in production as of now.
 
-### Basic syntax of Cosmo
+## Basic syntax of Cosmo
 
 Cosmo has a C-style syntax for the most part. Variables and methods are always defined with their types first. For example:<br/>
 ![image](https://github.com/cosmo-lang/cosmo/assets/49625808/952f91d1-d8cf-41e0-a7f4-1e48b9fb3d50)
@@ -21,7 +21,7 @@ You can access properties using any of the below syntaxes:<br/>
 Classes are defined and created as below:<br/>
 ![image](https://github.com/cosmo-lang/cosmo/assets/49625808/c684671c-9d93-4053-9be2-f4ccf2318d5e)
 
-# Operator overloading metamethods
+## Operator overloading metamethods
 
 Cosmo supports overloading specific operators via methods on a class.  
 Below is a list of each metamethod name along with it's corresponding operator
