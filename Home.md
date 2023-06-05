@@ -40,4 +40,7 @@ Cosmo supports overloading specific operators via methods on a class. Below is a
 `band$` - `&`  
 `bor$` - `|`  
 `bshr$` - `>>`  
-`bshl$` - `<<`  
+`bshl$` - `<<`
+
+Honorable mentions:
+`to_string` - `<string>`
