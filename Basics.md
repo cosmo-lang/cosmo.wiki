@@ -15,3 +15,28 @@ You can access properties using any of the below syntaxes:
 
 Classes are defined and created as below:  
 ![image](https://github.com/cosmo-lang/cosmo/assets/49625808/c684671c-9d93-4053-9be2-f4ccf2318d5e)
+
+## Operator overloading metamethods
+Cosmo supports overloading specific operators via methods on a class. Below is a list of each metamethod name along with it's corresponding operator
+
+`add$` - `+`  
+`sub$` - `-`  
+`mul$` - `*`  
+`div$` - `/`  
+`idiv$` - `//`  
+`pow$` - `^`  
+`mod$` - `%`  
+`gte$` - `>=`  
+`lte$` - `<=`  
+`unm$` - `-` (unary)  
+`unp$` - `+` (unary)  
+`size$` - `#`  
+`bnot$` - `~` (unary)  
+`bxor$` - `~`  
+`band$` - `&`  
+`bor$` - `|`  
+`bshr$` - `>>`  
+`bshl$` - `<<`
+
+Also:
+`to_string` - `<string>` (casting to string)
