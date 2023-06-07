@@ -1,6 +1,6 @@
 This page will cover the basics of Cosmo, such as: syntax, conventions, and intrinsics.
 
-## Basic syntax of Cosmo
+## Basic syntax
 Cosmo has a C-style syntax for the most part. Variables and methods are always defined with their types first. For example:  
 ![image](https://github.com/cosmo-lang/cosmo/assets/49625808/952f91d1-d8cf-41e0-a7f4-1e48b9fb3d50)
 
