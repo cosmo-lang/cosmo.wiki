@@ -16,8 +16,8 @@ You can access properties using any of the below syntaxes:
 Classes are defined and created as below:  
 ![image](https://github.com/cosmo-lang/cosmo/assets/49625808/c684671c-9d93-4053-9be2-f4ccf2318d5e)
 
-## Operator overloading metamethods
-Cosmo supports overloading specific operators via methods on a class. Below is a list of each metamethod name along with it's corresponding operator
+## Meta methods
+Cosmo supports overloading specific operators (and other things) via methods on a class. Below is a list of each meta method name along with it's corresponding operator (or functionality)
 
 `add$` - `+`  
 `sub$` - `-`  
@@ -39,4 +39,4 @@ Cosmo supports overloading specific operators via methods on a class. Below is a
 `bshl$` - `<<`
 
 Also:
-`to_string` - `<string>` (casting to string)
+`to_string` - calls when casting to string (e.x. `<string>abc`) will call `abc->to_string` if it's a class instance
