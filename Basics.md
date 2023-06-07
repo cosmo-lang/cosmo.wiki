@@ -1,7 +1,8 @@
 This page will cover the basics of Cosmo, such as: syntax, conventions, and intrinsics.
 
 ## Basic syntax
-Cosmo has a C-style syntax for the most part. Variables and methods are always defined with their types first. For example:  
+Cosmo has a C-style syntax for the most part. Variables and methods are always defined with their types first.  
+For example:  
 ![image](https://github.com/cosmo-lang/cosmo/assets/49625808/952f91d1-d8cf-41e0-a7f4-1e48b9fb3d50)
 
 Vectors are defined like any other language.  
@@ -15,6 +16,12 @@ You can access properties using any of the below syntaxes:
 
 Classes are defined and created as below:  
 ![image](https://github.com/cosmo-lang/cosmo/assets/49625808/c684671c-9d93-4053-9be2-f4ccf2318d5e)
+
+Parentheses are optional if a method can accept 0 arguments.  
+This also goes for function definitions.  
+In this code, `first` and `last` are methods.  
+![image](https://github.com/cosmo-lang/cosmo/assets/49625808/95ce21e2-0aa8-4499-b54c-5338a7dde9a0)
+
 
 ## Meta methods
 Cosmo supports overloading specific operators (and other things) via methods on a class. Below is a list of each meta method name along with it's corresponding operator (or functionality)
