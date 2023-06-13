@@ -3,19 +3,19 @@ This page will cover the basics of Cosmo, such as: syntax, conventions, and intr
 ## Basic syntax
 Cosmo has a C-style syntax for the most part. Variables and methods are always defined with their types first.  
 For example:  
-![image](https://github.com/cosmo-lang/cosmo/assets/49625808/952f91d1-d8cf-41e0-a7f4-1e48b9fb3d50)
+![image](https://github.com/cosmo-lang/cosmo/assets/49625808/60ddc2ac-0ef0-45c1-a5dc-7de56b0b4515)  
 
 Vectors are defined like any other language.  
 ![image](https://github.com/cosmo-lang/cosmo/assets/49625808/739cd6c0-6703-4323-9b89-a9efe8a1a1cd)
 
 Tables are defined like as below:  
-![image](https://github.com/cosmo-lang/cosmo/assets/49625808/5e3f340b-88a8-4591-9d41-d8d671be17dd)
+![image](https://github.com/cosmo-lang/cosmo/assets/49625808/8f0d0643-769f-46d0-a87e-93cf50833fe1)  
 
 You can access properties using any of the below syntaxes:  
 ![image](https://github.com/cosmo-lang/cosmo/assets/49625808/858c82d5-3f4f-42bb-817a-82df353e44d1)
 
 Classes are defined and created as below:  
-![image](https://github.com/cosmo-lang/cosmo/assets/49625808/c684671c-9d93-4053-9be2-f4ccf2318d5e)
+![image](https://github.com/cosmo-lang/cosmo/assets/49625808/1e6282df-ad6d-412a-b4c0-5c34185afc9a)  
 
 Parentheses are optional if a method can accept 0 arguments.  
 This also goes for function definitions.  
