@@ -1,4 +1,4 @@
-# Thank you for your interest in contributing!
+Thank you for your interest in contributing!
 This page will document everything you might need to know to start contributing features to Cosmo.  
 
 Firstly, let me define what I mean when I say "intrinsic". I am referring to anything that is available to Cosmo without having to install a package. For example: the `puts` and `gets` functions are global intrinsics, and the `HTTP` and `System` libraries are imported intrinsics.
@@ -12,10 +12,18 @@ use * from "colors"
 
 ## Crystal Intrinsics
 
-If you want to define Cosmo intrinsics that rely on Crystal to run (or are performance intensive), you can refer to [`src/cosmo/runtime/intrinsic`](https://github.com/cosmo-lang/cosmo/tree/master/src/cosmo/runtime/intrinsic). There are two types of intrinsics you can create via Cosmo's Crystal API: [`Lib`s](https://cosmo-lang.github.io/cosmo/Cosmo/Intrinsic/Lib.html), and [`IFunction`s](https://cosmo-lang.github.io/cosmo/Cosmo/Intrinsic/IFunction.html). A `Lib` is just a table behind the scenes, and holds associated `IFunction`s or other values. It contains an `inject` method which assigns any associated values into the scope. Here is the `FileLib.inject` method (for the `File` library) as an example:  
+If you want to define Cosmo intrinsics that rely on Crystal to run (or are performance intensive), you can refer to [`src/cosmo/runtime/intrinsic`](https://github.com/cosmo-lang/cosmo/tree/master/src/cosmo/runtime/intrinsic). There are two types of intrinsics you can create via Cosmo's Crystal API: [`Lib`s](https://cosmo-lang.github.io/cosmo/Cosmo/Intrinsic/Lib.html), and [`IFunction`s](https://cosmo-lang.github.io/cosmo/Cosmo/Intrinsic/IFunction.html).
+
+### Intrinsic::Lib
+A `Lib` is just a table behind the scenes, and holds associated `IFunction`s or other values. It contains an `inject` method which assigns any associated values into the scope. Here is the `FileLib.inject` method (for the `File` library) as an example:  
 ![image](https://github.com/cosmo-lang/cosmo/assets/49625808/9b5eda88-c93f-49bc-9d84-31bee4527241)
 
-As you can see, it defines a hash called `file` and assigns all of the `File` library's functions into it. It then assigns the `file` hash to the name `File` in the scope.
+As you can see, it defines a hash called `file` and assigns all of the `File` library's functions into it. It then assigns the `file` hash to the name `File` in the scope.  
+
+### Intrinsic::IFunction
+An `IFunction` is just a regular function, just without a body node. They are called like normal functions, besides having to interpret the function body. Arity checks are done just like normal functions as well. The below example of an `IFunction` (taken from `Math::atan`) has an arity of 1, meaning that it will throw if any more or any less arguments are provided.  
+![image](https://github.com/cosmo-lang/cosmo/assets/49625808/c8a18f65-8eb2-4658-ad15-847ce6e82417)
+
 
 ## Grammar
 
