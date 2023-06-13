@@ -1,4 +1,4 @@
-# Welcome to the Cosmo Wiki!
+Welcome to the Cosmo Wiki!
 This Wiki will (soon) contain everything you need to know about Cosmo!
 
 ## About
