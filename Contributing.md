@@ -12,7 +12,7 @@ use * from "colors"
 
 ## Crystal Intrinsics
 
-If you want to define Cosmo intrinsics that rely on Crystal to run (or are performance intensive), you can refer to [`src/cosmo/runtime/intrinsic`](https://github.com/cosmo-lang/cosmo/tree/master/src/cosmo/runtime/intrinsic). There are two types of intrinsics you can create via Cosmo's Crystal API: [`Lib`s](https://cosmo-lang.github.io/cosmo/Cosmo/Intrinsic/Lib.html), and [`IFunction`s](https://cosmo-lang.github.io/cosmo/Cosmo/Intrinsic/IFunction.html). A `Lib` is just a table behind the scenes, and holds associated `IFunction`s or other values. It contains an `inject` method which assigns any associated values into the scope. Here is the `FileLib.inject` method (for the `File` library) as an example:
+If you want to define Cosmo intrinsics that rely on Crystal to run (or are performance intensive), you can refer to [`src/cosmo/runtime/intrinsic`](https://github.com/cosmo-lang/cosmo/tree/master/src/cosmo/runtime/intrinsic). There are two types of intrinsics you can create via Cosmo's Crystal API: [`Lib`s](https://cosmo-lang.github.io/cosmo/Cosmo/Intrinsic/Lib.html), and [`IFunction`s](https://cosmo-lang.github.io/cosmo/Cosmo/Intrinsic/IFunction.html). A `Lib` is just a table behind the scenes, and holds associated `IFunction`s or other values. It contains an `inject` method which assigns any associated values into the scope. Here is the `FileLib.inject` method (for the `File` library) as an example:  
 ![image](https://github.com/cosmo-lang/cosmo/assets/49625808/9b5eda88-c93f-49bc-9d84-31bee4527241)
 
 As you can see, it defines a hash called `file` and assigns all of the `File` library's functions into it. It then assigns the `file` hash to the name `File` in the scope.
