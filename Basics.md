@@ -22,6 +22,12 @@ This also goes for function definitions.
 In this code, `first` and `last` are methods.  
 ![image](https://github.com/cosmo-lang/cosmo/assets/49625808/95ce21e2-0aa8-4499-b54c-5338a7dde9a0)
 
+## Module system
+Cosmo's module system is similar to TypeScript. Here is the syntax to import a file in the same directory:
+```es
+use member from "./mod_name"
+```
+You can import any intrinsics or Stars packages by just omitting the `./` and writing the name of the package/intrinsic.
 
 ## Meta methods
 Cosmo supports overloading specific operators (and other things) via methods on a class. Below is a list of each meta method name along with it's corresponding operator (or functionality)
