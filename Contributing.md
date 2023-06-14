@@ -12,7 +12,7 @@ use * from "colors"
 
 ## Crystal Intrinsics
 
-If you want to define Cosmo intrinsics that rely on Crystal to run (or are performance intensive), you can refer to [`src/cosmo/runtime/intrinsic`](https://github.com/cosmo-lang/cosmo/tree/master/src/cosmo/runtime/intrinsic). There are two types of intrinsics you can create via Cosmo's Crystal API: [`Lib`s](https://cosmo-lang.github.io/cosmo/Cosmo/Intrinsic/Lib.html), and [`IFunction`s](https://cosmo-lang.github.io/cosmo/Cosmo/Intrinsic/IFunction.html).
+If you want to define Cosmo intrinsics that rely on Crystal to run (or are performance intensive), you can refer to [`src/cosmo/runtime/intrinsic`](https://github.com/cosmo-lang/cosmo/tree/master/src/cosmo/runtime/intrinsic). There are two types of intrinsics you can create via Cosmo's Crystal API: [`Lib`](https://cosmo-lang.github.io/cosmo/Cosmo/Intrinsic/Lib.html)s, and [`IFunction`](https://cosmo-lang.github.io/cosmo/Cosmo/Intrinsic/IFunction.html)s.
 
 ### Intrinsic::Lib
 A `Lib` is just a table behind the scenes, and holds associated `IFunction`s or other values. It contains an `inject` method which assigns any associated values into the scope. Here is the `FileLib.inject` method (for the `File` library) as an example:  
