@@ -31,7 +31,8 @@ You can import any intrinsics or Stars packages by just omitting the `./` and wr
 
 ## Main function
 
-Cosmo does support a main function, and it must return an `int`. The `int` returned is the exit code for the program. Anything other than 0 will result in an error. Here we are implicitly returning 0 by just writing it verbatim. This function is also where you would accept any arguments passed through the Cosmo CLI with the `--` flag (see `cosmo -h`). For example:  
+Cosmo does support a main function, and it must return an `int`. The `int` returned is the exit code for the program. Anything other than 0 will result in an error. Here we are implicitly returning 0 by just writing it verbatim. This function is also where you would accept any arguments passed through the Cosmo CLI with the `--` flag (see `cosmo -h`).  
+For example:  
 ![image](https://github.com/cosmo-lang/cosmo/assets/49625808/60ddc2ac-0ef0-45c1-a5dc-7de56b0b4515)  
 
 ## Meta methods
