@@ -29,15 +29,20 @@ use member from "./mod_name"
 ```
 You can import any intrinsics or Stars packages by just omitting the `./` and writing the name of the package/intrinsic.
 
+## Main function
+
+Cosmo does support a main function, and it must return an `int`. The `int` returned is the exit code for the program. Anything other than 0 will result in an error. Here we are implicitly returning 0 by just writing it verbatim. This function is also where you would accept any arguments passed through the Cosmo CLI with the `--` flag (see `cosmo -h`). For example:  
+![image](https://github.com/cosmo-lang/cosmo/assets/49625808/60ddc2ac-0ef0-45c1-a5dc-7de56b0b4515)  
+
 ## Meta methods
-Cosmo supports overloading specific operators (and other things) via methods on a class. Below is a list of each meta method name along with it's corresponding operator (or functionality)
+Cosmo supports overloading specific operators (and other things) via methods on a class. Below is a list of each meta method name along with it's corresponding operator (or functionality). Each operator listed is binary unless otherwise stated.
 
 `add$` - `+`  
 `sub$` - `-`  
 `mul$` - `*`  
 `div$` - `/`  
-`idiv$` - `//`  
-`pow$` - `^`  
+`idiv$` - `//` - same as `(a / b).floor`  
+`pow$` - `^` - exponentation, not XOR  
 `mod$` - `%`  
 `gte$` - `>=`  
 `lte$` - `<=`  
@@ -45,11 +50,12 @@ Cosmo supports overloading specific operators (and other things) via methods on 
 `unp$` - `+` (unary)  
 `size$` - `#`  
 `bnot$` - `~` (unary)  
-`bxor$` - `~`  
 `band$` - `&`  
 `bor$` - `|`  
+`bxor$` - `~`  
 `bshr$` - `>>`  
-`bshl$` - `<<`
+`bshl$` - `<<`  
 
 Also:
-`to_string` - calls when casting to string (e.x. `<string>abc`) will call `abc->to_string` if it's a class instance
+`to_string` - calls when casting to string (e.x. `<string>abc` will call `abc->to_string` if it's a class instance)  
+`is_in$` - calls when using an `is in` expression (e.x. `foo is in bar` will call `bar->is_in$(foo)`)
