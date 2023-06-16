@@ -21,7 +21,7 @@ A `Lib` is just a table behind the scenes, and holds associated `IFunction`s or 
 As you can see, it defines a hash called `file` and assigns all of the `File` library's functions into it. It then assigns the `file` hash to the name `File` in the scope.  
 
 ### Intrinsic::IFunction
-An `IFunction` is just a regular function, just without a body node. They are called like normal functions, besides having to interpret the function body. Arity checks are done just like normal functions as well. The below example of an `IFunction` (taken from `Math::atan`) has an arity of 1, meaning that it will throw if any more or any less arguments are provided.  
+An `IFunction` is just a regular function, just without a body node. They are called like normal functions, besides having to interpret the function body. Arity checks are done just like normal functions as well. The below example of an `IFunction` (taken from `Math::atan`) has an arity of 1, meaning that it will throw if any more or any less arguments are provided. It also uses the [TypeChecker#assert](https://cosmo-lang.github.io/cosmo/Cosmo/TypeChecker.html#assert%28typedef%3AString%2Cvalue%3AValueType%2Ctoken%3AToken%29%3ANil-instance-method) method to make sure the input is a float or an integer.
 ![image](https://github.com/cosmo-lang/cosmo/assets/49625808/c8a18f65-8eb2-4658-ad15-847ce6e82417)
 
 
